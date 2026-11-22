@@ -3,4 +3,4 @@ project(DCPs)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(DCPs main.cpp)
+add_executable(q1 q1.cpp)

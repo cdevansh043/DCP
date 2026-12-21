@@ -4,3 +4,4 @@ project(DCP)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(q1 q1.cpp)
+add_executable(q4 q4.cpp)

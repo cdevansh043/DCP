@@ -1,3 +1,5 @@
+// Write a program to check for string palindrome
+
 #include <iostream>
 #include <string>
 #include <cctype>

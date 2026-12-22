@@ -2,6 +2,7 @@
 
 #include <iostream>
 #include <string>
+#include <vector>
 
 bool compare(std::string& s1, std::string& s2){
     int l1 = s1.length();
@@ -58,8 +59,8 @@ int main(){
     int n;
     std::cin >> n;
     std::vector<std::string> s(n);
-    for(int i = 0; i < n; i++){
-        std::cin >> s[i];
+    for(int i = 0; i <= n; i++){
+        std::getline(std::cin, s[i]);
     }
     lexographical(s,0,n);
     std::cout << std::endl;

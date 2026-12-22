@@ -27,8 +27,8 @@ int main(){
     sumR = recursiveSum(n);
     clock_t endR = clock();
 
-    std::cout << "Sum (Iterative) : " << sumI << "\n Total Iterative Time : " << (endI - stI) * CLOCKS_PER_SEC << " seconds.\n\n";
-    std::cout << "Sum (Recursive) : " << sumR << "\n Total Recursive Time : " << (endR - stR) * CLOCKS_PER_SEC << " seconds.\n\n";
+    std::cout << "Sum (Iterative) : " << sumI << "\n Total Iterative Time : " << static_cast<double>(endI - stI) / CLOCKS_PER_SEC << " seconds.\n\n";
+    std::cout << "Sum (Recursive) : " << sumR << "\n Total Recursive Time : " << static_cast<double>(endR - stR) / CLOCKS_PER_SEC << " seconds.\n\n";
 
 
     return 0;
